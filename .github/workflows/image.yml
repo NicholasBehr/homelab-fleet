@@ -22,7 +22,7 @@ jobs:
       - uses: cachix/install-nix-action@75c75c31ebece974e48ebc36b4ad125bd97bd97b # v31
         with:
           install_url: https://releases.nixos.org/nix/nix-2.31.2/install
-      - uses: nix-community/cache-nix-action@b16f249a0248efec86dd9d4224cb75f1ffa48bcc
+      - uses: nix-community/cache-nix-action@38809bb8d0300b1815b1738134eb7398ff2c8657
         with:
           primary-key: nix-v2-linux-image-${{ inputs.image }}-${{ hashFiles('flake.lock') }}-${{ github.sha }}
           restore-prefixes-first-match: |
