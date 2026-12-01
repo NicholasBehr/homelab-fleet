@@ -1,7 +1,7 @@
 {
   description = "Disposable unprivileged NixOS LXC service images";
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     immich-nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
     paperless-nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
   };
